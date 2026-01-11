@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эль-Класико: Реал Мадрид vs Барселона</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        .header {
+            background: linear-gradient(to right, #004993 0%, #004993 49.5%, #fff 49.5%, #fff 50.5%, #000 50.5%, #000 100%);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            position: relative;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .header .live-status {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #DB4437; /* Google Red for 'LIVE' */
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.8em;
+        }
+        .match-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin-top: 10px;
+        }
+        .team {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .score {
+            font-size: 3em;
+            font-weight: bold;
+            color: #4285F4; /* Google Blue for score */
+        }
+        .container {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .video-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        h2 {
+            color: #004993;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="live-status">ПРЯМОЙ ЭФИР</div>
+        <h1>ЭЛЬ-КЛАСИКО</h1>
+        <div class="match-info">
+            <div class="team">РЕАЛ МАДРИД</div>
+            <div class="score">2 : 1</div> <!-- Пример счета матча 26 октября 2025 -->
+            <div class="team">БАРСЕЛОНА</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="video-section">
+            <h2>Голы и лучшие моменты матча</h2>
+            <div class="video-wrapper">
+                <!-- Вставляем ваше видео с Rutube -->
+                <iframe src="rutube.sport" frameborder="0" allow="clipboard-write; initial-scale=1.0; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <p>
+                Голы и лучшие моменты матча между "Реалом" и "Барселоной" от 26 октября 2025 года. Прямые трансляции таких матчей часто доступны на сайтах [Матч ТВ](https://matchtv.ru) и Sportbox.ru.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
